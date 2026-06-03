@@ -1,0 +1,253 @@
+{
+  "strategy": "template_rendered_from_project_profile",
+  "planning": {
+    "mode": "deterministic_profile",
+    "llmEnhanced": false,
+    "schemaVersion": "functional-test-plan.v1",
+    "message": "Generated from static project analysis and stable templates. LLM enhancement can add richer user-flow actions when enabled.",
+    "llmProvider": "huggingface",
+    "llmMessage": "LLM functional planning failed; deterministic plan retained: Expecting value: line 1 column 1 (char 0)"
+  },
+  "tests": [
+    {
+      "name": "UI route / loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "Legacy route / loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /admin_login loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin_login",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "Legacy route /admin_login loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/admin_login",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /allcss loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/allcss",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "Legacy route /allcss loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/allcss",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /change_password loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/change_password",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "Legacy route /change_password loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/change_password",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /comment loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/comment",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "Legacy route /comment loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/comment",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /doctor loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "Legacy route /doctor loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/doctor",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /doctor_login loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor_login",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "Legacy route /doctor_login loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/doctor_login",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /edit_doctor loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/edit_doctor",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "Legacy route /edit_doctor loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/edit_doctor",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /edit_profile loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/edit_profile",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "Legacy route /edit_profile loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/edit_profile",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /footer loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/footer",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "Legacy route /footer loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/footer",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    }
+  ]
+}

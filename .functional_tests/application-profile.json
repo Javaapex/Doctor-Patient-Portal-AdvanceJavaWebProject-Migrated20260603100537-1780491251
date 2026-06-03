@@ -1,0 +1,43 @@
+{
+  "applicationType": "LEGACY_ENTERPRISE_APPLICATION",
+  "frameworkSignals": {
+    "springBoot": false,
+    "restController": false,
+    "mvcController": false,
+    "uiFramework": "JSP",
+    "legacyEnterprise": true,
+    "openApiSpec": null,
+    "springBootPackage": ""
+  },
+  "recommendedFunctionalTools": [
+    "PLAYWRIGHT",
+    "SELENIUM"
+  ],
+  "endpoints": [],
+  "uiRoutes": [
+    "/",
+    "/admin_login",
+    "/allcss",
+    "/change_password",
+    "/comment",
+    "/doctor",
+    "/doctor_login",
+    "/edit_doctor",
+    "/edit_profile",
+    "/footer",
+    "/footersimple",
+    "/navbar",
+    "/patient",
+    "/signup",
+    "/user_appointment",
+    "/user_login",
+    "/view_appointment",
+    "/view_doctor"
+  ],
+  "runtime": {
+    "requiresServerStartup": true,
+    "defaultPort": 8080,
+    "allocatedPort": 56425,
+    "baseUrl": "http://localhost:56425"
+  }
+}
